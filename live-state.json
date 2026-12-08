@@ -1,6 +1,7 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "1970-01-01T00:00:00.000Z",
-  "statusOverrides": {},
-  "customMilestones": []
+  "schemaVersion": 2,
+  "alg": "AES-256-GCM",
+  "updatedAt": "2026-12-08T05:53:16.680Z",
+  "iv": "RAzrLpJyHzHYCUhd",
+  "ciphertext": "t78fWaRN02yCpT0OA7WquZaHsFMEkkkV8cLzt19QtByyCjnuyWdbXacpVMK75mTnVOypnshXO9cHV6JARuIbKxQ3gLoc64RQduJj54H7FBjjdYGUOrIrMMRyJNGS7R+XmrXDHDO1vyWnUSzNiRgveupVXcy3G0vYG4UMoQHHAgX7qUCpySqZ2VRmQhkgzV+IIUqDgkJ4n+iuNgsWxrSkRkBXN+XlJqE2HplNrfeSeI2zyB6yi1yIVmFCyUGGFgDLdwuJ4ecSN5wXHowsL6brIif+MY0J/7EfspKIR6FjwZoTiwlvNTO5zJJPpBxiXY0kqB0zOEe213hUY/O3OjbApbA/89nZBj5q"
 }
